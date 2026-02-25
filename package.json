@@ -1,0 +1,27 @@
+{
+  "name": "webserver6toa",
+  "version": "1.0.0",
+  "description": "Web server con node, express y ejs",
+  "homepage": "https://github.com/joseluismanonrosario/WebServer6toA#readme",
+  "bugs": {
+    "url": "https://github.com/joseluismanonrosario/WebServer6toA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joseluismanonrosario/WebServer6toA.git"
+  },
+  "license": "MIT",
+  "author": "Jose Luis Manon Rosario",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon ./src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
